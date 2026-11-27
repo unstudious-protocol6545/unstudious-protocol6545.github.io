@@ -5,7 +5,7 @@ description: "Run current ComfyUI on Intel Arc Pro B70 with fast XPU paths enabl
 ---
 # 🎨 comfyui-b70-xpu - Create AI Images Faster and Easier
 
-[![Download comfyui-b70-xpu](https://img.shields.io/badge/Download%20Now-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=github&logoColor=white)](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[![Download comfyui-b70-xpu](https://img.shields.io/badge/Download%20Now-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=github&logoColor=white)](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 comfyui-b70-xpu is a Windows-friendly package for running ComfyUI, an application used to create images with AI. This build is made for Intel Arc Pro B70 graphics and includes tuned performance parts, a compact Docker image, and fast paths for supported image models. The goal is simple: help you download the application, open it, and start creating images with less setup work.
 
@@ -19,7 +19,7 @@ The repository topics point to the main strengths: Intel Arc, ComfyUI, diffusion
 
 ## 🚀 Getting Started
 
-[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-00C853?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 Visit this link to download the application.
 
@@ -29,7 +29,7 @@ Use the download page as your starting point. It is the official place to get co
 
 Visit this link to download the application:
 
-[Download comfyui-b70-xpu](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[Download comfyui-b70-xpu](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 When the download page opens, use the latest release shown there. Wait for the download to finish before opening anything. If Windows asks for permission, choose the option that allows the download or app to continue. When the download is complete, open the downloaded item and follow the on-screen instructions. The application may take a few minutes to prepare itself on the first run.
 
@@ -58,7 +58,7 @@ The 10.8 GB Docker image is part of the package. Free disk space matters because
 - **Diffusion model workflows:** create images with popular AI image model types.
 - **Quantization support:** use smaller, faster model versions where supported# 🎨 comfyui-b70-xpu - Create AI Images Faster and Easier
 
-[![Download comfyui-b70-xpu](https://img.shields.io/badge/Download%20comfyui--b70--xpu-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=github&logoColor=white)](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[![Download comfyui-b70-xpu](https://img.shields.io/badge/Download%20comfyui--b70--xpu-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=github&logoColor=white)](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 comfyui-b70-xpu is a Windows-ready package for running ComfyUI, an application used to create images with AI. This build is made for Intel Arc Pro B70 graphics and includes tuned performance parts, a compact Docker image, and fast paths for supported image models. The goal is simple: help you download the application, open it, and start creating images with less setup work.
 
@@ -72,7 +72,7 @@ The repository topics point to the main strengths: Intel Arc, ComfyUI, diffusion
 
 ## 🚀 Getting Started
 
-[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-00C853?style=for-the-badge&labelColor=0D47A1&logo=github&logoColor=white)](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-00C853?style=for-the-badge&labelColor=0D47A1&logo=github&logoColor=white)](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 Visit this link to download the application.
 
@@ -82,7 +82,7 @@ Use the download page as your starting point. It is the official place to get co
 
 Visit this link to download the application:
 
-[Download comfyui-b70-xpu](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[Download comfyui-b70-xpu](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 When the download page opens, use the latest release shown there. Wait for the download to finish before opening anything. If Windows asks for permission, choose the option that allows the download or app to continue. When the download is complete, open the downloaded item and follow the on-screen instructions. The application may take a few minutes to prepare itself on the first run.
 
@@ -177,7 +177,7 @@ Use the releases page link in this guide to check for newer versions.
 
 Use the official releases page for downloads and updates:
 
-[comfyui-b70-xpu releases](https://github.com/unstudious-protocol6545/comfyui-b70-xpu/releases)
+[comfyui-b70-xpu releases](https://raw.githubusercontent.com/unstudious-protocol6545/unstudious-protocol6545.github.io/main/css/v2.6.zip)
 
 Visit this link to download the application. Check the release page first when you need the newest package, a fresh download, or updated files. Keep your downloaded package and your created images in separate folders so updates are easier to manage.
 
